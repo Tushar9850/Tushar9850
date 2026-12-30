@@ -4,7 +4,7 @@
 
 # Hi, I'm Tushar 👋
 
-### AI Engineer | Building and shipping LLM-powered applications
+### Building practical AI systems with LLMs, agents, and thoughtful engineering.
 
 [![GitHub followers](https://img.shields.io/github/followers/Tushar9850?label=Followers&style=for-the-badge&logo=github)](https://github.com/Tushar9850)
 [![Profile views](https://komarev.com/ghpvc/?username=Tushar9850&style=for-the-badge&color=8B5CF6)](https://github.com/Tushar9850)
